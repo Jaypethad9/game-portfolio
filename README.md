@@ -1,8 +1,8 @@
-# Game Development Portfolio
+# Jay Pethad · Unity Game Portfolio
 
 I made these five games in Unity and published them on [itch.io](https://jaypethad.itch.io/). You can play them all in your browser. Click any screenshot and choose **Run game**.
 
-If you only have time for one, I'd start with the platformer.
+**[Play the nine-level platformer](https://jaypethad.itch.io/platformer-game)** — my pick for a first game. Move with the arrow keys, jump with Space and shoot with left Alt.
 
 [Platformer](https://jaypethad.itch.io/platformer-game) · [Top Down Driver](https://jaypethad.itch.io/top-down-driver) · [Snowboarder](https://jaypethad.itch.io/snowboarder-game) · [Chess](https://jaypethad.itch.io/chess-game) · [Quiz-I-Cool](https://jaypethad.itch.io/quiz-game)
 
