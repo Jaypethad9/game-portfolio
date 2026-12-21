@@ -4,6 +4,8 @@ I made these five games in Unity and published them on [itch.io](https://jaypeth
 
 If you only have time for one, I'd start with the platformer.
 
+[Platformer](https://jaypethad.itch.io/platformer-game) · [Top Down Driver](https://jaypethad.itch.io/top-down-driver) · [Snowboarder](https://jaypethad.itch.io/snowboarder-game) · [Chess](https://jaypethad.itch.io/chess-game) · [Quiz-I-Cool](https://jaypethad.itch.io/quiz-game)
+
 ## [Platformer](https://jaypethad.itch.io/platformer-game)
 
 There are nine levels to play through. Even in the first one, getting past the saw is only half the jump. There's a cherry to grab on the way down and an enemy waiting on the other side.
